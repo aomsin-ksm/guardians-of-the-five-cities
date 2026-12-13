@@ -1,0 +1,40 @@
+{
+ "id": "black_panther",
+ "name": "Black Panther",
+ "map": "poison",
+ "role": "fast",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 77,
+   "frameH": 35,
+   "pivotX": 39,
+   "pivotY": 34,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 80,
+   "frameH": 37,
+   "pivotX": 39,
+   "pivotY": 32,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 88,
+   "frameH": 44,
+   "pivotX": 41,
+   "pivotY": 38,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

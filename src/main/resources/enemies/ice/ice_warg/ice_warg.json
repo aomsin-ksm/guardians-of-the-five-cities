@@ -1,0 +1,40 @@
+{
+ "id": "ice_warg",
+ "name": "Ice Warg",
+ "map": "ice",
+ "role": "fast",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 77,
+   "frameH": 36,
+   "pivotX": 40,
+   "pivotY": 34,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 79,
+   "frameH": 35,
+   "pivotX": 38,
+   "pivotY": 32,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 84,
+   "frameH": 37,
+   "pivotX": 38,
+   "pivotY": 32,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

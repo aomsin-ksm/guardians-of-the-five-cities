@@ -1,0 +1,40 @@
+{
+ "id": "ice_golem",
+ "name": "Ice Golem",
+ "map": "ice",
+ "role": "special",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 75,
+   "frameH": 72,
+   "pivotX": 38,
+   "pivotY": 71,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 97,
+   "frameH": 84,
+   "pivotX": 49,
+   "pivotY": 77,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 116,
+   "frameH": 78,
+   "pivotX": 54,
+   "pivotY": 67,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

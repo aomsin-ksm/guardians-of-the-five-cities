@@ -1,0 +1,11 @@
+{
+ "pyramid_front": {
+  "frameW": 202,
+  "frameH": 142,
+  "frames": 24,
+  "frameMs": 80,
+  "screenX": 316,
+  "screenY": 308,
+  "note": "enemies with screen x <= 482 are inside the door: draw them BEFORE this layer, others AFTER"
+ }
+}

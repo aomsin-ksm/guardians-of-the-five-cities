@@ -1,0 +1,40 @@
+{
+ "id": "skeletal_scorpion",
+ "name": "Skeletal Scorpion",
+ "map": "wind",
+ "role": "fast",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 73,
+   "frameH": 58,
+   "pivotX": 34,
+   "pivotY": 50,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 75,
+   "frameH": 61,
+   "pivotX": 32,
+   "pivotY": 48,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 76,
+   "frameH": 59,
+   "pivotX": 35,
+   "pivotY": 51,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

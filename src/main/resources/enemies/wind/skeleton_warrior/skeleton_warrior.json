@@ -1,0 +1,40 @@
+{
+ "id": "skeleton_warrior",
+ "name": "Skeleton Warrior",
+ "map": "wind",
+ "role": "normal",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 43,
+   "frameH": 58,
+   "pivotX": 15,
+   "pivotY": 52,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 67,
+   "frameH": 61,
+   "pivotX": 33,
+   "pivotY": 53,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 41,
+   "frameH": 56,
+   "pivotX": 19,
+   "pivotY": 50,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

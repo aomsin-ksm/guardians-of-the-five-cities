@@ -1,0 +1,40 @@
+{
+ "id": "brass_bull",
+ "name": "Brass Bull",
+ "map": "fire",
+ "role": "fast",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 104,
+   "frameH": 62,
+   "pivotX": 51,
+   "pivotY": 60,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 113,
+   "frameH": 61,
+   "pivotX": 56,
+   "pivotY": 57,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 119,
+   "frameH": 64,
+   "pivotX": 56,
+   "pivotY": 57,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

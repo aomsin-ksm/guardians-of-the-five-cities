@@ -1,0 +1,40 @@
+{
+ "id": "ice_gnome",
+ "name": "Ice Gnome",
+ "map": "ice",
+ "role": "normal",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 38,
+   "frameH": 58,
+   "pivotX": 17,
+   "pivotY": 56,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 54,
+   "frameH": 64,
+   "pivotX": 18,
+   "pivotY": 54,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 41,
+   "frameH": 60,
+   "pivotX": 19,
+   "pivotY": 54,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

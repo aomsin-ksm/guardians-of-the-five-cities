@@ -1,0 +1,30 @@
+{
+ "id": "skeleton_warlord",
+ "name": "Skeleton Warlord",
+ "map": "wind",
+ "role": "boss",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 215,
+   "frameH": 138,
+   "pivotX": 101,
+   "pivotY": 129,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 226,
+   "frameH": 168,
+   "pivotX": 114,
+   "pivotY": 144,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

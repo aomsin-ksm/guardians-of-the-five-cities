@@ -1,0 +1,11 @@
+{
+ "castle_front": {
+  "frameW": 128,
+  "frameH": 180,
+  "frames": 24,
+  "frameMs": 80,
+  "screenX": 896,
+  "screenY": 398,
+  "note": "draw AFTER enemies. Enemies walk row 8 to x=958 then straight up to y=534 into the gate"
+ }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head><meta charset="UTF-8"><title>Guardians of the Five Cities</title></head>
+<body>
+<p><b>Guardians of the Five Cities</b> เป็นเกมป้องกันฐาน (tower defense) เขียนด้วย Java และ JavaFX
+สำหรับวิชา 2110215 Project (a GUI application)</p>
+
+<h1>เกมเล่นอย่างไร</h1>
+<p>ศัตรูเดินตามทางเดินบนแผนที่เข้ามาหาฐานของผู้เล่น ผู้เล่นซื้อป้อมไปวางบนจุดวางป้อมข้างทางเพื่อยิงศัตรูก่อนถึงฐาน</p>
+<ul>
+  <li>ผู้เล่นเริ่มด่านด้วยเหรียญ 200 เหรียญ และชีวิตของฐาน 20 ดวง</li>
+  <li>แต่ละด่านมี 10 รอบ ศัตรูแต่ละรอบเป็นศัตรู 4 บทบาท ได้แก่ Normal, Fast, Special และ Boss (บอสออกเฉพาะรอบที่ 10)</li>
+  <li>ฆ่าศัตรูได้เหรียญ ใช้ซื้อป้อมเพิ่ม ขายป้อมได้เงินคืน 60% ของราคาซื้อ</li>
+  <li>ศัตรูที่เดินถึงฐานทำให้เสียชีวิต (Normal และ Fast ดวงละ 1, Special 2, Boss 10) ถ้าชีวิตหมดคือแพ้</li>
+  <li>ชนะเมื่อจบครบ 10 รอบโดยที่ชีวิตยังเหลือ ได้ดาวตามชีวิตที่เหลือ (15 ขึ้นไป 3 ดาว, 10 ถึง 14 ได้ 2 ดาว, 1 ถึง 9 ได้ 1 ดาว)</li>
+  <li>ชนะด่านหนึ่งแล้วปลดล็อกป้อมธาตุของด่านนั้นและเปิดด่านถัดไป</li>
+</ul>
+
+<h1>ด่านทั้ง 5</h1>
+<table style="border-collapse:collapse" border="1">
+<caption>ด่านทั้ง 5 ของเกม</caption>
+<tr><th>ด่าน</th><th>เมือง</th><th>ธาตุ</th><th>ศัตรูพิเศษประจำด่าน</th><th>บอส</th></tr>
+<tr><td>1</td><td>Volcano City</td><td>ไฟ</td><td>Ifrit: ฟื้นคืนชีพหนึ่งครั้ง</td><td>Fire Salamander</td></tr>
+<tr><td>2</td><td>Desert City</td><td>ลม</td><td>Skeleton Shieldbearer: มีโล่ลดดาเมจเป้าเดี่ยว</td><td>Skeleton Warlord</td></tr>
+<tr><td>3</td><td>Glacier City</td><td>น้ำแข็ง</td><td>Ice Golem: มีเกราะ โดนไฟแล้วเกราะแตก</td><td>Ice Queen</td></tr>
+<tr><td>4</td><td>Forest City</td><td>พิษ</td><td>Orc: ไม่ติดชะลอ และเดือดเมื่อ HP ต่ำ</td><td>Ogre</td></tr>
+<tr><td>5</td><td>Magic City</td><td>มืด</td><td>Ash Monk: ล้างสถานะและฟื้น HP ให้ศัตรูรอบตัว</td><td>Crown Guardian</td></tr>
+</table>
+
+<h1>ป้อม 7 ชนิด</h1>
+<table style="border-collapse:collapse" border="1">
+<caption>ป้อมทั้ง 7 ชนิด</caption>
+<tr><th>ป้อม</th><th>ราคา</th><th>ผลของป้อม</th></tr>
+<tr><td>Archer</td><td>50</td><td>ยิงศัตรูเป้าเดี่ยว (ซื้อได้ตั้งแต่เริ่ม)</td></tr>
+<tr><td>Cannon</td><td>90</td><td>ลูกระเบิดทำดาเมจเป็นพื้นที่ 3x3 ช่อง (ซื้อได้ตั้งแต่เริ่ม)</td></tr>
+<tr><td>Fire</td><td>70</td><td>ทำให้ศัตรูติดไฟ ดาเมจต่อเนื่อง 4 ต่อวินาที นาน 3 วินาที</td></tr>
+<tr><td>Wind</td><td>100</td><td>คลื่นลมทะลุโดนศัตรูทุกตัวในแนวเส้นตรง</td></tr>
+<tr><td>Ice</td><td>75</td><td>ทำให้ศัตรูเดินช้าลง 40% นาน 2 วินาที</td></tr>
+<tr><td>Poison</td><td>85</td><td>ใส่พิษสะสมได้สูงสุด 5 ชั้น ชั้นละ 2 ดาเมจต่อวินาที</td></tr>
+<tr><td>Dark</td><td>110</td><td>สาปศัตรู: รับดาเมจมากขึ้น 25% และให้เหรียญมากขึ้น 50% เมื่อตาย</td></tr>
+</table>
+
+<h1>โครงสร้างโปรแกรม</h1>
+<p>โปรแกรมแยกเป็น 2 ส่วนชัดเจน เพื่อให้ตรรกะของเกมทดสอบด้วย JUnit ได้โดยไม่ต้องเปิดหน้าจอ</p>
+<ul>
+  <li><b>ส่วนตรรกะเกม</b> (ไม่เรียก JavaFX เลย): แพ็กเกจ {@code wave}, {@code td.core}, {@code td.enemy}, {@code td.tower},
+      {@code td.effect}, {@code td.map} และ {@code td.game}</li>
+  <li><b>ส่วนหน้าจอ</b> (JavaFX): แพ็กเกจ {@code ui} และ {@code ui.art} อ่านสถานะจากส่วนตรรกะแล้ววาดลงจอ
+      ส่วนตรรกะส่ง {@code GameEvent} ออกมาเป็นคิว หน้าจอเอาไปวาดเอฟเฟกต์และเล่นเสียง</li>
+</ul>
+
+<h1>หลักการเขียนโปรแกรมเชิงวัตถุที่ใช้</h1>
+<ul>
+  <li><b>Inheritance:</b> {@code GameObject} &rarr; {@code Tower} &rarr; {@code ElementalTower} &rarr; ป้อมธาตุ (Fire, Ice, Poison, Dark)
+      และ {@code GameObject} &rarr; {@code Enemy} &rarr; ศัตรูแต่ละชนิด</li>
+  <li><b>Interface:</b> {@code Drawable}, {@code Updatable}, {@code Damageable} และ {@code StatusEffect}</li>
+  <li><b>Polymorphism:</b> ป้อมทุกชนิดถูกเรียก {@code update} เหมือนกัน แต่ {@code attack} ต่างกัน
+      ศัตรูแต่ละชนิด override วิธีรับดาเมจ การตาย และการเคลื่อนที่ของตัวเอง
+      และสถานะทุกชนิดถูกเรียกผ่าน {@code StatusEffect}</li>
+  <li><b>Access modifier:</b> ฟิลด์ของคลาสเป็น {@code private} เปลี่ยนค่าผ่านเมธอดเท่านั้น
+      เมธอดที่ให้เฉพาะคลาสลูกใช้เป็น {@code protected}</li>
+</ul>
+</body>
+</html>

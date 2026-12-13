@@ -1,0 +1,50 @@
+{
+ "id": "crown_soldier",
+ "name": "Crown Soldier",
+ "map": "dark",
+ "role": "normal",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 6,
+   "frameW": 73,
+   "frameH": 59,
+   "pivotX": 37,
+   "pivotY": 58,
+   "fps": 10,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 6,
+   "frameW": 91,
+   "frameH": 54,
+   "pivotX": 52,
+   "pivotY": 54,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "file": "attack.png",
+   "frames": 6,
+   "frameW": 88,
+   "frameH": 56,
+   "pivotX": 42,
+   "pivotY": 55,
+   "fps": 12,
+   "loop": false
+  },
+  "idle": {
+   "file": "idle.png",
+   "frames": 6,
+   "frameW": 74,
+   "frameH": 59,
+   "pivotX": 37,
+   "pivotY": 59,
+   "fps": 8,
+   "loop": true
+  }
+ }
+}

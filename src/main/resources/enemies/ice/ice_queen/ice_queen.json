@@ -1,0 +1,30 @@
+{
+ "id": "ice_queen",
+ "name": "Ice Queen",
+ "map": "ice",
+ "role": "boss",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 128,
+   "frameH": 127,
+   "pivotX": 71,
+   "pivotY": 126,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 184,
+   "frameH": 133,
+   "pivotX": 89,
+   "pivotY": 122,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

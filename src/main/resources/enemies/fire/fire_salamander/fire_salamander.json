@@ -1,0 +1,30 @@
+{
+ "id": "fire_salamander",
+ "name": "Fire Salamander",
+ "map": "fire",
+ "role": "boss",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 240,
+   "frameH": 105,
+   "pivotX": 122,
+   "pivotY": 96,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 251,
+   "frameH": 138,
+   "pivotX": 121,
+   "pivotY": 122,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

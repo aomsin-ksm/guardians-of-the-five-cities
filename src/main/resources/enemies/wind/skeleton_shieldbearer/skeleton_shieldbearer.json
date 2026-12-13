@@ -1,0 +1,70 @@
+{
+ "id": "skeleton_shieldbearer",
+ "name": "Skeleton Shieldbearer",
+ "map": "wind",
+ "role": "special",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 39,
+   "frameH": 72,
+   "pivotX": 17,
+   "pivotY": 64,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 85,
+   "frameH": 76,
+   "pivotX": 42,
+   "pivotY": 67,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 50,
+   "frameH": 71,
+   "pivotX": 25,
+   "pivotY": 64,
+   "fps": 20,
+   "loop": false
+  },
+  "shield": {
+   "file": "shield.png",
+   "frames": 24,
+   "frameW": 48,
+   "frameH": 61,
+   "pivotX": 8,
+   "pivotY": 51,
+   "fps": 20,
+   "loop": true
+  },
+  "shield_hit": {
+   "file": "shield_hit.png",
+   "frames": 8,
+   "frameW": 50,
+   "frameH": 38,
+   "pivotX": 1,
+   "pivotY": 37,
+   "fps": 20,
+   "loop": false
+  },
+  "shield_drop": {
+   "file": "shield_drop.png",
+   "frames": 24,
+   "frameW": 61,
+   "frameH": 62,
+   "pivotX": 10,
+   "pivotY": 48,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "fx",
+ "note": "ability fx; load with new EnemySprite(\"fx\"), draw(g, name, t, x, y, false)",
+ "animations": {
+  "ifrit_revive": {
+   "file": "ifrit_revive.png",
+   "frames": 16,
+   "frameW": 128,
+   "frameH": 144,
+   "pivotX": 64,
+   "pivotY": 132,
+   "fps": 16,
+   "loop": false,
+   "note": "Ifrit: play once when it revives with 30% HP"
+  },
+  "golem_armor_break": {
+   "file": "golem_armor_break.png",
+   "frames": 14,
+   "frameW": 128,
+   "frameH": 120,
+   "pivotX": 64,
+   "pivotY": 108,
+   "fps": 16,
+   "loop": false,
+   "note": "Ice Golem: fire hit breaks armour (3 s)"
+  },
+  "golem_armor_regrow": {
+   "file": "golem_armor_regrow.png",
+   "frames": 12,
+   "frameW": 128,
+   "frameH": 120,
+   "pivotX": 64,
+   "pivotY": 108,
+   "fps": 16,
+   "loop": false,
+   "note": "Ice Golem: armour returns after 3 s"
+  },
+  "monk_pulse": {
+   "file": "monk_pulse.png",
+   "frames": 14,
+   "frameW": 192,
+   "frameH": 192,
+   "pivotX": 96,
+   "pivotY": 96,
+   "fps": 16,
+   "loop": false,
+   "note": "Ash Monk: every 4 s, centre on the monk's feet; radius 80 px"
+  },
+  "heal_sparkle": {
+   "file": "heal_sparkle.png",
+   "frames": 12,
+   "frameW": 48,
+   "frameH": 68,
+   "pivotX": 24,
+   "pivotY": 62,
+   "fps": 14,
+   "loop": false,
+   "note": "on every unit the monk heals (monk itself too)"
+  },
+  "orc_enrage": {
+   "file": "orc_enrage.png",
+   "frames": 10,
+   "frameW": 128,
+   "frameH": 120,
+   "pivotX": 64,
+   "pivotY": 108,
+   "fps": 16,
+   "loop": false,
+   "note": "Orc: once, when HP drops below 50%"
+  },
+  "orc_rage_aura": {
+   "file": "orc_rage_aura.png",
+   "frames": 8,
+   "frameW": 120,
+   "frameH": 120,
+   "pivotX": 60,
+   "pivotY": 110,
+   "fps": 12,
+   "loop": true,
+   "note": "Orc: loop while enraged, draw BEFORE (behind) the orc"
+  }
+ }
+}

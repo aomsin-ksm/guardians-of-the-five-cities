@@ -1,0 +1,428 @@
+{
+ "scale": "all sizes below are screen px (art px x2)",
+ "frameMs": 80,
+ "towers": {
+  "archer": {
+   "idle": {
+    "file": "towers/archer_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/archer_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 4
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    44,
+    23
+   ],
+   "icon": "icons/archer_icon.png",
+   "projectile": {
+    "file": "projectiles/archer_projectile.png",
+    "frames": 1,
+    "frameW": 28,
+    "frameH": 10,
+    "pointsRight": true,
+    "rotateToVelocity": true,
+    "pierce": false,
+    "arc": false
+   },
+   "hit": {
+    "file": "hit_effects/archer_hit.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 64,
+    "centre": [
+     32,
+     32
+    ]
+   },
+   "stats": {
+    "cost": 50,
+    "damage": 10,
+    "attackEverySec": 1.0,
+    "rangeCells": 2,
+    "ability": "single target arrow"
+   }
+  },
+  "cannon": {
+   "idle": {
+    "file": "towers/cannon_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/cannon_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 0
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    54,
+    24
+   ],
+   "icon": "icons/cannon_icon.png",
+   "projectile": {
+    "file": "projectiles/cannon_projectile.png",
+    "frames": 2,
+    "frameW": 28,
+    "frameH": 20,
+    "pointsRight": true,
+    "rotateToVelocity": false,
+    "pierce": false,
+    "arc": true
+   },
+   "hit": {
+    "file": "hit_effects/cannon_blast_3x3.png",
+    "frames": 8,
+    "frameW": 192,
+    "frameH": 192,
+    "centre": [
+     96,
+     96
+    ]
+   },
+   "stats": {
+    "cost": 90,
+    "damage": 20,
+    "attackEverySec": 2.0,
+    "rangeCells": 2,
+    "ability": "explodes on the first enemy hit, damages every enemy in the 3x3 cells around it",
+    "splashCells": 3
+   },
+   "note": "barrel is part of the tower sprite (fixed aim, no rotation); muzzle flash + recoil are in the attack frames"
+  },
+  "fire": {
+   "idle": {
+    "file": "towers/fire_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/fire_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 2
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    32,
+    10
+   ],
+   "icon": "icons/fire_icon.png",
+   "projectile": {
+    "file": "projectiles/fire_projectile.png",
+    "frames": 4,
+    "frameW": 28,
+    "frameH": 20,
+    "pointsRight": true,
+    "rotateToVelocity": true,
+    "pierce": false,
+    "arc": false
+   },
+   "hit": {
+    "file": "hit_effects/fire_hit.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 64,
+    "centre": [
+     32,
+     32
+    ]
+   },
+   "stats": {
+    "cost": 100,
+    "damage": 12,
+    "attackEverySec": 1.0,
+    "rangeCells": 2,
+    "ability": "burn",
+    "burnSec": 3,
+    "burnDamagePerSec": "TODO (suggest 4)"
+   }
+  },
+  "wind": {
+   "idle": {
+    "file": "towers/wind_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/wind_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 2
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    32,
+    8
+   ],
+   "icon": "icons/wind_icon.png",
+   "projectile": {
+    "file": "projectiles/wind_projectile.png",
+    "frames": 4,
+    "frameW": 48,
+    "frameH": 64,
+    "pointsRight": true,
+    "rotateToVelocity": true,
+    "pierce": true,
+    "arc": false
+   },
+   "hit": {
+    "file": "hit_effects/wind_hit.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 64,
+    "centre": [
+     32,
+     32
+    ]
+   },
+   "stats": {
+    "cost": 70,
+    "damage": 7,
+    "attackEverySec": 0.5,
+    "rangeCells": 3,
+    "ability": "shoots a one-way wind wave toward the target; the wave pierces and hits every enemy it passes, once each",
+    "waveSpeedPxPerSec": 420,
+    "waveTravelPx": 192,
+    "waveHitHalfWidthPx": 30
+   }
+  },
+  "ice": {
+   "idle": {
+    "file": "towers/ice_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/ice_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 2
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    32,
+    16
+   ],
+   "icon": "icons/ice_icon.png",
+   "projectile": {
+    "file": "projectiles/ice_projectile.png",
+    "frames": 2,
+    "frameW": 28,
+    "frameH": 12,
+    "pointsRight": true,
+    "rotateToVelocity": true,
+    "pierce": false,
+    "arc": false
+   },
+   "hit": {
+    "file": "hit_effects/ice_hit.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 64,
+    "centre": [
+     32,
+     32
+    ]
+   },
+   "stats": {
+    "cost": 75,
+    "damage": 5,
+    "attackEverySec": 1.0,
+    "rangeCells": 2,
+    "ability": "slow",
+    "slowPercent": 40,
+    "slowSec": "TODO (suggest 2)"
+   }
+  },
+  "poison": {
+   "idle": {
+    "file": "towers/poison_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/poison_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 2
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    32,
+    18
+   ],
+   "icon": "icons/poison_icon.png",
+   "projectile": {
+    "file": "projectiles/poison_projectile.png",
+    "frames": 4,
+    "frameW": 24,
+    "frameH": 20,
+    "pointsRight": true,
+    "rotateToVelocity": false,
+    "pierce": false,
+    "arc": true
+   },
+   "hit": {
+    "file": "hit_effects/poison_hit.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 64,
+    "centre": [
+     32,
+     32
+    ]
+   },
+   "stats": {
+    "cost": 85,
+    "damage": 4,
+    "attackEverySec": 1.2,
+    "rangeCells": 2,
+    "ability": "poison stacks",
+    "stackPerHit": 1,
+    "maxStacks": 5,
+    "damagePerStackPerSec": 2,
+    "poisonSec": "TODO (suggest 4, refreshed on every hit)"
+   }
+  },
+  "dark": {
+   "idle": {
+    "file": "towers/dark_idle.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 80
+   },
+   "attack": {
+    "file": "towers/dark_attack.png",
+    "frames": 6,
+    "frameW": 64,
+    "frameH": 80,
+    "fireOnFrame": 2
+   },
+   "anchor": "draw frame top-left at (padCol*64, padRow*64 - 40) so the tower base sits on the pad",
+   "muzzle": [
+    32,
+    16
+   ],
+   "icon": "icons/dark_icon.png",
+   "projectile": {
+    "file": "projectiles/dark_projectile.png",
+    "frames": 4,
+    "frameW": 24,
+    "frameH": 24,
+    "pointsRight": true,
+    "rotateToVelocity": false,
+    "pierce": false,
+    "arc": false
+   },
+   "hit": {
+    "file": "hit_effects/dark_hit.png",
+    "frames": 8,
+    "frameW": 64,
+    "frameH": 64,
+    "centre": [
+     32,
+     32
+    ]
+   },
+   "stats": {
+    "cost": 110,
+    "damage": 10,
+    "attackEverySec": 1.5,
+    "rangeCells": 2,
+    "ability": "curse",
+    "damageTakenBonus": 0.25,
+    "goldBonusOnDeath": 0.5,
+    "curseSec": "TODO (suggest 4)"
+   }
+  }
+ },
+ "status": {
+  "burn": {
+   "file": "status/burn.png",
+   "frames": 6,
+   "frameW": 32,
+   "frameH": 32,
+   "loop": true
+  },
+  "chill": {
+   "file": "status/chill.png",
+   "frames": 6,
+   "frameW": 32,
+   "frameH": 32,
+   "loop": true
+  },
+  "curse": {
+   "file": "status/curse.png",
+   "frames": 6,
+   "frameW": 32,
+   "frameH": 32,
+   "loop": true
+  },
+  "poison": {
+   "file": "status/poison_levels.png",
+   "frames": 6,
+   "rows": 5,
+   "frameW": 64,
+   "frameH": 64,
+   "loop": true,
+   "use": "row = stacks - 1 (aura grows with stacks); draw centred on the enemy"
+  },
+  "poisonBadge": {
+   "file": "status/poison_badge.png",
+   "frames": 5,
+   "frameW": 48,
+   "frameH": 24,
+   "use": "frame = stacks - 1; draw centred just above the enemy HP bar"
+  }
+ },
+ "fx_extra": {
+  "curseGold": {
+   "file": "fx/curse_gold.png",
+   "frames": 8,
+   "frameW": 64,
+   "frameH": 64,
+   "centre": [
+    32,
+    40
+   ],
+   "use": "play where a cursed enemy dies (+50% gold)"
+  }
+ },
+ "fx": {
+  "build": {
+   "file": "fx/build/<tower>_build.png",
+   "frames": 16,
+   "frameW": 96,
+   "frameH": 128,
+   "drawAt": "(padCol*64 - 16, padRow*64 - 80)",
+   "note": "tower is inside the frames; after the last frame switch to the idle sheet"
+  },
+  "sell": {
+   "file": "fx/sell/<tower>_sell.png",
+   "frames": 14,
+   "frameW": 96,
+   "frameH": 128,
+   "drawAt": "(padCol*64 - 16, padRow*64 - 80)",
+   "note": "hide the tower when this starts; give the gold at frame 3"
+  }
+ }
+}

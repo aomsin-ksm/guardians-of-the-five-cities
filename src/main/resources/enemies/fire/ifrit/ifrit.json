@@ -1,0 +1,40 @@
+{
+ "id": "ifrit",
+ "name": "Ifrit",
+ "map": "fire",
+ "role": "special",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 79,
+   "frameH": 78,
+   "pivotX": 39,
+   "pivotY": 77,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 79,
+   "frameH": 82,
+   "pivotX": 39,
+   "pivotY": 82,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 106,
+   "frameH": 86,
+   "pivotX": 53,
+   "pivotY": 83,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

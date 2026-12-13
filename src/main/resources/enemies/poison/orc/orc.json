@@ -1,0 +1,40 @@
+{
+ "id": "orc",
+ "name": "Orc",
+ "map": "poison",
+ "role": "special",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 52,
+   "frameH": 72,
+   "pivotX": 25,
+   "pivotY": 66,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 80,
+   "frameH": 75,
+   "pivotX": 31,
+   "pivotY": 63,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 82,
+   "frameH": 80,
+   "pivotX": 38,
+   "pivotY": 70,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

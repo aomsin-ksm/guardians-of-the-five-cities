@@ -1,0 +1,50 @@
+{
+ "id": "crown_guardian",
+ "name": "Crown Guardian",
+ "map": "dark",
+ "role": "boss",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 6,
+   "frameW": 151,
+   "frameH": 126,
+   "pivotX": 76,
+   "pivotY": 124,
+   "fps": 10,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 6,
+   "frameW": 202,
+   "frameH": 118,
+   "pivotX": 106,
+   "pivotY": 116,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "file": "attack.png",
+   "frames": 6,
+   "frameW": 194,
+   "frameH": 134,
+   "pivotX": 93,
+   "pivotY": 132,
+   "fps": 12,
+   "loop": false
+  },
+  "idle": {
+   "file": "idle.png",
+   "frames": 6,
+   "frameW": 146,
+   "frameH": 129,
+   "pivotX": 69,
+   "pivotY": 127,
+   "fps": 8,
+   "loop": true
+  }
+ }
+}

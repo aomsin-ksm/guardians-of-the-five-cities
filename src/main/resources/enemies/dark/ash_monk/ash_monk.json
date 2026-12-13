@@ -1,0 +1,60 @@
+{
+ "id": "ash_monk",
+ "name": "Ash Monk",
+ "map": "dark",
+ "role": "special",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 6,
+   "frameW": 56,
+   "frameH": 73,
+   "pivotX": 28,
+   "pivotY": 72,
+   "fps": 10,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 4,
+   "frameW": 128,
+   "frameH": 78,
+   "pivotX": 59,
+   "pivotY": 77,
+   "fps": 8,
+   "loop": false
+  },
+  "attack": {
+   "file": "attack.png",
+   "frames": 6,
+   "frameW": 102,
+   "frameH": 79,
+   "pivotX": 60,
+   "pivotY": 78,
+   "fps": 12,
+   "loop": false
+  },
+  "idle": {
+   "file": "idle.png",
+   "frames": 6,
+   "frameW": 46,
+   "frameH": 77,
+   "pivotX": 18,
+   "pivotY": 76,
+   "fps": 8,
+   "loop": true
+  },
+  "hit": {
+   "file": "hit.png",
+   "frames": 2,
+   "frameW": 63,
+   "frameH": 77,
+   "pivotX": 40,
+   "pivotY": 76,
+   "fps": 12,
+   "loop": false
+  }
+ }
+}

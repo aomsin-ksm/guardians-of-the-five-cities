@@ -1,0 +1,40 @@
+{
+ "id": "goblin",
+ "name": "Goblin",
+ "map": "poison",
+ "role": "normal",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 42,
+   "frameH": 58,
+   "pivotX": 22,
+   "pivotY": 51,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 67,
+   "frameH": 60,
+   "pivotX": 36,
+   "pivotY": 51,
+   "fps": 20,
+   "loop": false
+  },
+  "gib": {
+   "file": "gib.png",
+   "frames": 24,
+   "frameW": 64,
+   "frameH": 66,
+   "pivotX": 31,
+   "pivotY": 57,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}

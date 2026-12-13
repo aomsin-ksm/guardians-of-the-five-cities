@@ -1,0 +1,30 @@
+{
+ "id": "ogre",
+ "name": "Ogre",
+ "map": "poison",
+ "role": "boss",
+ "facing": "right",
+ "note": "flip horizontally when moving left; pivot = feet on the path",
+ "animations": {
+  "walk": {
+   "file": "walk.png",
+   "frames": 24,
+   "frameW": 123,
+   "frameH": 124,
+   "pivotX": 72,
+   "pivotY": 105,
+   "fps": 20,
+   "loop": true
+  },
+  "death": {
+   "file": "death.png",
+   "frames": 24,
+   "frameW": 158,
+   "frameH": 125,
+   "pivotX": 82,
+   "pivotY": 103,
+   "fps": 20,
+   "loop": false
+  }
+ }
+}
